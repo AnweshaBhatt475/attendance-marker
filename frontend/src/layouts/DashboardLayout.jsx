@@ -65,7 +65,7 @@ const DashboardLayout = () => {
             icon: Users,
             isGroup: true,
             children: [
-              { name: 'Create New User', path: '/super-admin/admins/create' },
+              { name: 'Create New Admin', path: '/super-admin/admins/create' },
               { name: 'User List', path: '/super-admin/admins/list' },
             ],
           },
@@ -82,7 +82,7 @@ const DashboardLayout = () => {
             icon: Users,
             isGroup: true,
             children: [
-              { name: 'Create New User', path: '/admin/employees/create' },
+              { name: 'Create HR / Employee', path: '/admin/employees/create' },
               { name: 'User List', path: '/admin/employees/list' },
             ],
           },

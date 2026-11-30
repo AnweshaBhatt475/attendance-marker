@@ -9,7 +9,7 @@ import {
 import { useAuth } from '../../../context/AuthContext';
 
 /* ── Office hours config ── */
-const OFFICE_OPEN_HOUR = 9;   // 12 AM
+const OFFICE_OPEN_HOUR = 0;   // 12 AM
 const OFFICE_CLOSE_HOUR = 18;  // 12 AM (next day)
 
 const isOfficeOpen = (d) => { const h = d.getHours(); return h >= OFFICE_OPEN_HOUR && h < OFFICE_CLOSE_HOUR; };
