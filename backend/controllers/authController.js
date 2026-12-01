@@ -36,6 +36,8 @@ const login = catchAsync(async (req, res, next) => {
 
   // 2. Query user with password hash explicit select
   const user = await User.findOne({ email }).select('+password');
+  console.log('LOGIN EMAIL:', email);
+  console.log('USER FOUND:', !!user);
 
   if (!user) {
     return next(new AppError('Invalid email or password.', 401));
